@@ -1,12 +1,13 @@
 # 😂 memeOracle
 
-**Utility MCP Server** — 0 tools | Part of [ToolOracle](https://tooloracle.io)
+> **Status (2026-12-10): on hold.** The tools of this server currently answer `tool_unavailable` (only the health check responds); they are not available for use and are not sold. The endpoint below is kept for reference. Current tool classes (FREE / PAID / HOLD): https://tooloracle.io/.well-known/x402.json (`routes[].commercial_class`)
+
+**Utility MCP Server** | Part of [ToolOracle](https://tooloracle.io)
 
 ![Tools](https://img.shields.io/badge/MCP_Tools-0-10B898?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Live-00C853?style=flat-square)
-![Tier](https://img.shields.io/badge/Tier-Free-2196F3?style=flat-square)
+![Status](https://img.shields.io/badge/Status-On_hold-9E9E9E?style=flat-square)
 
-## Quick Connect
+## Quick Connect (on hold: tools answer `tool_unavailable`)
 
 ```bash
 # Claude Desktop / Cursor / Windsurf
@@ -32,27 +33,21 @@ npx -y mcp-remote https://tooloracle.io/meme/mcp/
 
 ## Pricing
 
-| Tier | Rate Limit | Price |
-|------|-----------|-------|
-| Free | 100 calls/day | €0 |
-| Pro | 10,000 calls/day | €29/month |
-| Enterprise | Unlimited | Custom |
-
-> Free tier includes all tools with rate limiting. Upgrade for higher limits and priority support.
+Not available while on hold (no free tier, no paid tier). ToolOracle's paid endpoints (x402-v2, USDC on Base) are listed at https://tooloracle.io/.well-known/x402.
 
 ## Part of ToolOracle
 
-memeOracle is one of **42 specialized MCP servers** in the [ToolOracle](https://tooloracle.io) ecosystem — the largest collection of production-ready MCP tools for AI agents.
+memeOracle is one of **42 specialized MCP servers** in the [ToolOracle](https://tooloracle.io) ecosystem.
 
 
 
 **Related Oracles:**
 - [FeedOracle](https://feedoracle.io) — Evidence-grade compliance data infrastructure
-- [ToolOracle](https://tooloracle.io) — 42 Oracles, 390+ MCP Tools
+- [ToolOracle](https://tooloracle.io) — MCP server platform
 
 ## Links
 
-- 🌐 Live: `https://tooloracle.io/meme/mcp/`
+- 🌐 Endpoint (on hold): `https://tooloracle.io/meme/mcp/`
 - 📚 Docs: [tooloracle.io/docs](https://tooloracle.io/docs)
 - 🏠 Platform: [tooloracle.io](https://tooloracle.io)
 
